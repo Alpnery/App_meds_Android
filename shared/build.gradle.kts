@@ -21,7 +21,7 @@ kotlin {
     // JVM: usado nos testes e, mais tarde, na versão Mac (desktop).
     jvm()
 
-    androidLibrary {
+    android {
         namespace = "pt.appmeds.medicacao.shared"
         compileSdk = libs.versions.android.compileSdk.get().toInt()
         minSdk = libs.versions.android.minSdk.get().toInt()
